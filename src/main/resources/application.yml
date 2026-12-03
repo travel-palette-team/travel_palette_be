@@ -39,3 +39,14 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
+
+---
+# 2026-12-03 공공데이터포털 URL 및 키 관리
+mofa:
+  api:
+    # 안전공지
+    notice:
+      base-url: http://apis.data.go.kr/1262000/NoticeService2/getNoticeList2
+      service-key: f9a6640d39ccb76781943908a505191c055b282f776f220748182594db3e95da
+      expiration-date : 2028-11-12
+      default-num-of-rows: 5
