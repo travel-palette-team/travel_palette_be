@@ -25,6 +25,7 @@ dependencies {
 	annotationProcessor 'org.projectlombok:lombok'
 	testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
 	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+	runtimeOnly 'com.mysql:mysql-connector-j'
 	testCompileOnly 'org.projectlombok:lombok'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 	testAnnotationProcessor 'org.projectlombok:lombok'
@@ -32,4 +33,15 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+}
+// 나중에 쓸 수도 있는 예전 파일들: 지우지 않고 컴파일에서만 제외
+sourceSets {
+	main {
+		java {
+			exclude '**/travelalert/client/MofaAppClient.java'
+			exclude '**/travelalert/dto/MofaAlertApiReponse.java'
+			exclude '**/travelalert/entity/**'
+			exclude '**/global/config/ResetClientConfig.java'
+		}
+	}
 }

@@ -91,3 +91,6 @@ out/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# VS Code Java 확장 빌드 결과물
+bin/
